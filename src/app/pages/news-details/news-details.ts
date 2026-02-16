@@ -13,7 +13,13 @@ type SourceNewsItem = {
   short_desc: string;
 };
 
-
+/**
+ * Component responsible for displaying the details of a specific news article.
+ * 
+ * It extracts the article ID from the route parameters, fetches the corresponding
+ * data from the backend service, and manages the UI state (loading, error, and article content)
+ * using Angular Signals for efficient reactivity.
+ */
 @Component({
   selector: 'app-news-details',
   standalone: true,
