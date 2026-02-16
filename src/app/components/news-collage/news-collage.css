@@ -1,0 +1,95 @@
+.news-wrap {
+  max-width: 1120px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.head h2 {
+  margin: 0;
+  color: #004ba0;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+
+.head a {
+  color: #004ba0;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid #fdb913;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.status {
+  margin: 0;
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #e8edf5;
+  border-radius: 12px;
+  color: #1b2b4b;
+  font-weight: 600;
+}
+
+.status.error {
+  color: #8a1f1f;
+  border-color: #f1c2c2;
+  background: #fff7f7;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e8edf5;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 43, 92, 0.14);
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  height: clamp(140px, 16vw, 190px);
+  object-fit: cover;
+  display: block;
+}
+
+.meta {
+  color: #6d7a90;
+  font-size: .8rem;
+  padding: .75rem .9rem .2rem;
+}
+
+.card h3 {
+  margin: 0;
+  color: #0c1b33;
+  font-size: 1rem;
+  line-height: 1.35;
+  padding: 0 .9rem 1rem;
+}
+
+@media (max-width: 1024px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .grid { grid-template-columns: 1fr; }
+}
+.card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}

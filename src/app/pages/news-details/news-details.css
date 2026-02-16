@@ -1,0 +1,25 @@
+.news-details {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1rem 2rem;
+}
+
+.news-details h1 {
+  margin: 0 0 0.5rem;
+  color: #0c1b33;
+}
+
+.news-details .meta {
+  margin: 0 0 1rem;
+  color: #6d7a90;
+  font-size: 0.9rem;
+}
+
+.news-details .hero-image {
+  width: 100%;
+  height: clamp(180px, 32vw, 420px);
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+  margin-bottom: 1rem;
+}

@@ -1,0 +1,39 @@
+.banner {
+  background: linear-gradient(135deg, #004ba0 0%, #002b5c 100%);
+  color: #fff;
+  padding: 3rem 1.25rem;
+  border-bottom: 4px solid #fdb913;
+}
+
+.banner-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.kicker {
+  color: #fdb913;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.5rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.subtitle {
+  margin: 0.75rem 0 1.25rem;
+  max-width: 640px;
+}
+
+button {
+  background: #fdb913;
+  color: #002b5c;
+  border: none;
+  padding: 0.7rem 1.1rem;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+}

@@ -1,0 +1,50 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #fdb913;
+  border-bottom: 3px solid #004ba0;
+}
+
+.inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  height: 72px;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  color: #002b5c;
+  font-size: 1.4rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav a {
+  color: #002b5c;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.cta {
+  border: none;
+  background: #004ba0;
+  color: #fff;
+  padding: 0.55rem 0.9rem;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 860px) {
+  .nav { display: none; }
+}

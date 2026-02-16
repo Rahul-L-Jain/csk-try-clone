@@ -1,0 +1,13 @@
+@if (loading()) {
+  <p>Loading...</p>
+}
+@else if (!article()) {
+  <p>Article not found</p>
+} @else {
+  <section class="news-details">
+    <h1>{{ article()!.news_title }}</h1>
+    <p class="meta">{{ article()!.news_provider_name }} • {{ article()!.created_on }}</p>
+    <img class="hero-image" [src]="article()!.news_provider_pic" [alt]="article()!.news_title" />
+    <p>{{ article()!.short_desc }}</p>
+  </section>
+}

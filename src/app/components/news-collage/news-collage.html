@@ -1,0 +1,25 @@
+<section class="news-wrap">
+  <div class="head">
+    <h2>News</h2>
+    <a href="#">View More</a>
+  </div>
+
+  @if (loading) {
+  <p class="status">Loading latest news...</p>
+  } @else if (error) {
+  <p class="status error">{{ error }}</p>
+  } @else {
+  <div class="grid">
+    @for (item of news; track item.id) {
+    <a class="card-link" [routerLink]="['/news', item.id]">
+      <article class="card">
+        <img [src]="item.image" [alt]="item.title" />
+        <div class="meta">{{ item.category }} • {{ item.date }}</div>
+        <h3>{{ item.title }}</h3>
+      </article>
+    </a>
+    }
+  </div>
+
+  }
+</section>
