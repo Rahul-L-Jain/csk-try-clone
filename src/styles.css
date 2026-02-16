@@ -1,1 +1,16 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+  --csk-yellow: #fdb913;
+  --csk-blue: #004ba0;
+  --csk-dark-blue: #002b5c;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f6f8fc;
+  color: #0c1b33;
+}
